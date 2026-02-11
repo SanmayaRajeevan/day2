@@ -7,6 +7,7 @@ import MediaCard from './components/MediaCard'
 import DataTable from './components/DataTable'
 import { Route, Routes } from 'react-router-dom'
 import StateBasic from './components/StateBasic'
+import Counter from './components/Counter'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -18,7 +19,7 @@ function App() {
   <Route path="/" element={<MediaCard/>}/>
   <Route path="/t" element={<DataTable/>}/>
   <Route path="/s" element={<StateBasic/>}/>
-
+ <Route path="/c" element={<Counter/>}/>
 </Routes>
       {/* <DataTable/> */}
       {/* <MediaCard/> */}
