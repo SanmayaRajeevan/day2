@@ -38,6 +38,12 @@ const Navbar = () => {
           <Button color="inherit">
             <Link to={'/c'} style={{color:'white'}}>Counter</Link> 
           </Button>
+          <Button color="inherit">
+            <Link to={'/e'} style={{color:'white'}}>Example</Link> 
+          </Button>
+          <Button color="inherit">
+            <Link to={'/a'} style={{color:'white'}}>ApiData</Link> 
+          </Button>
         </Toolbar>
       </AppBar>
     </Box>
